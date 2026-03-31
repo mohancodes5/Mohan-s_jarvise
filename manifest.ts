@@ -1,0 +1,13 @@
+import type { MetadataRoute } from "next";
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: "Assistant",
+    short_name: "Assistant",
+    description: "AI chat — OpenAI, Claude, or Ollama",
+    start_url: "/",
+    display: "standalone",
+    background_color: "#faf9f5",
+    theme_color: "#faf9f5",
+  };
+}
