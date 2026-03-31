@@ -1,0 +1,13 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# After deploy, add OPENAI_API_KEY or ANTHROPIC_API_KEY in Environment
+# (Ollama on localhost will not work on Render unless you point OLLAMA_BASE_URL elsewhere).
+
+services:
+  - type: web
+    name: ai-assistant
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
